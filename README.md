@@ -73,6 +73,12 @@ A full **cryptography lecture series** that goes from classical ciphers to moder
 | 📊 **[Vulnerability Management Program](https://github.com/omarnegmm/vulnerability-management-program)** | End-to-end VM lifecycle on a lab host (DEPI). **110 vulnerabilities** triaged, **attack surface cut by 50%** (24 → 12 open ports), 7 manual fixes and 16 documented risk exceptions, with a remediation matrix and executive dashboard. | Nessus · OpenVAS · Nmap · CVSS |
 | 🧪 **[Cybersecurity Portfolio](https://github.com/omarnegmm/cybersecurity-portfolio)** | Labs and reports, including a Wazuh SIEM home lab, a suspicious login investigation, and network scanning with vulnerability assessment. | Wazuh · Nmap · Linux |
 
+### Team projects and open-source contributions
+
+| Project | My contribution | Stack |
+|---|---|---|
+| 🛡️ **[VIGEX: AI-Augmented Blue Team Pipeline](https://github.com/AhmedElkadeem0/AI-Augmented-Blue-Team-Pipeline)** | Core contributor (40+ commits). It's a vendor-agnostic SOC pipeline that ingests **FortiGate, Cisco, Suricata, Windows/AD and Linux** logs, detects multi-stage attacks with rules and **machine learning**, explains every alert with **SHAP**, and contains threats behind a **human-approval SOAR gate**. | Python · scikit-learn · SHAP · Docker · Suricata |
+
 ---
 
 ### Tech stack
