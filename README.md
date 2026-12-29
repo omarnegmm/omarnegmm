@@ -1,7 +1,8 @@
 <h1 align="center">Omar Negm</h1>
-<h3 align="center">SOC Analyst · Blue Team · Vulnerability Management</h3>
+<h3 align="center">SOC Analyst · Blue Team · Vulnerability Management · Programming Instructor</h3>
 
 <p align="center">
+  <a href="https://www.youtube.com/@OmarNegm-j3f"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.linkedin.com/in/omar-negm-89a2952b5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:onegm375@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/omarnegmm/cybersecurity-portfolio"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
@@ -12,12 +13,54 @@
 
 ### About me
 
-I'm a cybersecurity practitioner focused on **defensive security**: monitoring, detecting and responding to threats, and turning vulnerability data into prioritised, actionable risk.
+I'm a cybersecurity practitioner focused on **defensive security**: monitoring, detecting and responding to threats, and turning vulnerability data into prioritised, actionable risk. I'm also a **programming instructor** at **The Digital Twin**, and I teach cryptography on **[YouTube](https://www.youtube.com/@OmarNegm-j3f)**.
 
+- 👨‍🏫 Teach programming at **The Digital Twin** and explain cryptography concepts clearly on my YouTube channel
 - 🛡️ Hands-on with **SIEM monitoring (Wazuh / Elastic)**, log analysis and alert triage
 - 🔎 Run **vulnerability assessments** end to end: scoping, scanning, CVSS scoring, remediation planning and reporting
 - 🧠 Build security tooling in **Python**, including SOAR-style automation and from-scratch cryptographic systems
 - 🌱 Currently deepening my skills in **detection engineering, Splunk and threat hunting**
+
+---
+
+### Teaching
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 👨‍🏫 The Digital Twin
+I'm a **programming instructor** on The Digital Twin platform. I teach programming fundamentals and help students build practical, hands-on skills.
+
+</td>
+<td width="50%" valign="top">
+
+#### 📺 Cryptography on YouTube
+A full **cryptography lecture series** that goes from classical ciphers to modern public-key systems: DES, AES and block cipher modes, RSA, hashing, ECC and ECDSA, digital certificates, cryptanalysis and quantum computing.
+
+<a href="https://www.youtube.com/@OmarNegm-j3f"><img src="https://img.shields.io/badge/Watch_the_series-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="Watch on YouTube"/></a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📚 Selected lectures</b></summary>
+
+| Topic | Video |
+|---|---|
+| DES: key generation | [Watch](https://www.youtube.com/watch?v=f0OYGqHM2gU) |
+| AES algorithm | [Watch](https://www.youtube.com/watch?v=2yJR8LwlLGg) |
+| Block cipher modes of operation | [Watch](https://www.youtube.com/watch?v=G8HFdmGP5aM) |
+| RSA | [Watch](https://www.youtube.com/watch?v=QR3eJippxuo) |
+| Hashing | [Watch](https://www.youtube.com/watch?v=uxXASaMQcA8) |
+| Elliptic curve cryptography (ECC) | [Watch](https://www.youtube.com/watch?v=j1nzANBBmdA) |
+| ECDSA | [Watch](https://www.youtube.com/watch?v=y8sEqfX3nfQ) |
+| Digital certificates and security on the Internet | [Watch](https://www.youtube.com/watch?v=8BwDJT9X5hI) |
+| Cryptanalysis | [Watch](https://www.youtube.com/watch?v=w5Lu1lEPTP0) |
+| Quantum computing and cryptography | [Watch](https://www.youtube.com/watch?v=pgBJJGKHzvo) |
+
+</details>
 
 ---
 
@@ -72,4 +115,4 @@ I'm a cybersecurity practitioner focused on **defensive security**: monitoring, 
 
 ---
 
-<p align="center"><i>Open to SOC Analyst and Blue Team opportunities. Feel free to reach out.</i></p>
+<p align="center"><i>Open to SOC Analyst, Blue Team and teaching opportunities. Feel free to reach out.</i></p>
